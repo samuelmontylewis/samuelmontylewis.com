@@ -5,6 +5,7 @@ This is the blog and web application for **Samuel Monty Lewis**. The project was
 AI was used throughout development to help with writing code, debugging, improving the structure of the application, and implementing features.
 
 The website also uses **Supabase** for authentication, including account confirmation and password reset functionality.
+
 Disclamer: As the database is hosted on the the free tier of Supabase, the site may show ```Failed to fetch```. This is the cause of Supabase auto stoping the database after some duration of inactivity, requireing it to be manuly be turned on again.
 
 ## Live demo
